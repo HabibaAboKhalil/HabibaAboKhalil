@@ -15,6 +15,14 @@
 Team project on a clinical and protein-expression breast cancer dataset: SQL Server for cleaning, Python for EDA, R for the statistical analysis, and an XGBoost + SMOTE model that predicts patient status, served through a Dash app. Also a Tableau dashboard.
 `Python` `SQL` `R` `XGBoost` `SMOTE` `Dash` `Tableau`
 
+### [Automotive Sales Dashboard](https://github.com/HabibaAboKhalil/automotive-sales-dashboard-powerbi) — BMW sales in Power BI
+Five years of BMW sales data (2019-2023), cleaned in Power Query and modelled in Power BI into an executive dashboard with KPIs, bookmarks and interactive navigation. It surfaced the top models and markets, and the decisions behind them.
+`Power BI` `Power Query` `Data modelling` `KPIs`
+
+### [Lisan Eldad](https://github.com/HabibaAboKhalil/lisan-eldad) — Arabic text-to-speech
+Graduation project, graded Excellent: a reading system for Classical Arabic, built on a pronunciation database created from scratch with Arabic grammar rules integrated so the reading stays correct. Presented at Ebdaa Festival 13.
+`Text-to-Speech` `Arabic` `NLP`
+
 ### [World Population Dashboard](https://github.com/HabibaAboKhalil/World_Population_Dashboard_Using_Dash-) — interactive dashboard
 World population data from 1970 to 2023, cleaned and explored in Python, with an interactive Dash dashboard: continent, country and year filters, growth and density views.
 `Python` `pandas` `Plotly` `Dash`

@@ -1,9 +1,33 @@
-<h1 align="center">Hi, I'm Habiba Abo Khalil 👋 
+# Hi, I'm Habiba Abo Khalil 👋
 
-I'm Interested in anything related to the field of data analysis , AI and  programming </h1>
+**AI engineer and instructor in Egypt.** I teach machine learning and programming, and I build ML and data projects in Python.
 
-Muslim/student at the Faculty of Electronic Engineering, Department of Computer Engineering and Science, Menoufia University
-<p align="center"> 
-Skills: 
-  Python /SQL / Excel / Tableau/ Database / ML /DL /Data analysis
+- Teaching Assistant (معيد), AI Department — Al-Ryada University
+- Online Instructor at Majmaah University, Saudi Arabia (since 2023) — AI, Machine Learning and Reasoning
+- MSc in Artificial Intelligence — in progress
+- BSc in Computer Science and Engineering, Menoufia University (2020–2025)
 
+**What I work with:** Python · scikit-learn · XGBoost · TensorFlow / Keras · pandas · SQL · Power BI · Tableau · Dash
+
+## Selected projects
+
+### [BRCA-Analysis](https://github.com/HabibaAboKhalil/BRCA-Analysis) — breast cancer survival analysis and prediction
+Team project on a clinical and protein-expression breast cancer dataset: SQL Server for cleaning, Python for EDA, R for the statistical analysis, and an XGBoost + SMOTE model that predicts patient status, served through a Dash app. Also a Tableau dashboard.
+`Python` `SQL` `R` `XGBoost` `SMOTE` `Dash` `Tableau`
+
+### [World Population Dashboard](https://github.com/HabibaAboKhalil/World_Population_Dashboard_Using_Dash-) — interactive dashboard
+World population data from 1970 to 2023, cleaned and explored in Python, with an interactive Dash dashboard: continent, country and year filters, growth and density views.
+`Python` `pandas` `Plotly` `Dash`
+
+### [AI_Models](https://github.com/HabibaAboKhalil/AI_Models) — machine learning notebooks
+The notebooks I use in my teaching: linear and logistic regression, decision trees and SVM, K-Means clustering, an ANN on diabetes data, and a CNN on MNIST.
+`scikit-learn` `Keras` `TensorFlow` `matplotlib`
+
+### [Smart To-Do List](https://github.com/HabibaAboKhalil/-Junior_Python_Assessment_-) — Python task manager
+Add, complete and delete tasks, track daily progress, filter by status, and save locally. Built with Python and ipywidgets.
+`Python` `ipywidgets`
+
+## Contact
+
+- LinkedIn: [habiba-abokhalil](https://www.linkedin.com/in/habiba-abokhalil-1602bb220)
+- Email: **habibaabokhalil99@gmail.com**
